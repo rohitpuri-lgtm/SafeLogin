@@ -95,3 +95,92 @@ To learn more about React Native, take a look at the following resources:
 - [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
 - [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
 - [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+
+
+
+# Objective
+
+Simulate a login flow where:
+
+Users enter their username and password.
+
+On successful login, a JWT is securely stored.
+
+Automatically logs in if a valid token exists.
+
+Provides a logout button to clear the token.
+
+Protects certain screens from unauthorized access.
+
+✅ Features
+
+✅ Login form for username & password
+
+✅ Securely store JWT using react-native-encrypted-storage
+
+✅ Auto-login if token is present in storage
+
+✅ Logout functionality that clears the stored token
+
+✅ Block access to protected screens without valid token
+
+# Concepts Covered
+
+Secure Token Storage
+
+Authentication Flow
+
+Conditional Navigation
+
+Protected Screens
+
+Data Encryption
+
+# Setup & Installation
+1️⃣ Prerequisites
+
+Node.js (Recommended ≥16.x)
+
+React Native CLI (without Expo)
+
+Android Studio or Xcode
+
+2️⃣ Clone the Repository
+git clone https://github.com/yourusername/secure-login-app.git
+cd secure-login-app
+
+3️⃣ Install Dependencies
+npm install
+
+
+Or using yarn:
+
+yarn install
+
+4️⃣ Link Native Modules (Important)
+npx react-native link react-native-encrypted-storage
+
+
+Or follow manual installation instructions:
+https://github.com/emeraldsanto/react-native-encrypted-storage#manual-installation
+
+5️⃣ Run on Android
+npx react-native run-android
+
+
+Or run on iOS:
+
+npx react-native run-ios
+
+# Notes
+
+This app uses https://reqres.in/api/login
+ as a fake API for testing login.
+
+Example credentials for testing:
+ • Email: eve.holt@reqres.in
+ • Password: cityslicka
+
+📄 License
+
+MIT License
